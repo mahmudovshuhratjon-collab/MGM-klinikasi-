@@ -1,0 +1,6 @@
+{
+  "name": "MedKarta — Tibbiy Klinika Tizimi",
+  "description": "Tibbiyot klinikasi uchun bemorlarni ro'yxatga olish, kasallik tarixini yuritish va tezkor qidiruv tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
